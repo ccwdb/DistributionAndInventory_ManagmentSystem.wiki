@@ -1,1 +1,1 @@
-Welcome to the DistributionAndInventory_ManagmentSystem wiki!
+你好，这是C++ qt
